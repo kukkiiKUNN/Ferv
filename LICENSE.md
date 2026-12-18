@@ -23,7 +23,7 @@ Copyright © 2026 Cookie. All rights reserved.
 
 ## サービス名とロゴ
 
-Claude は Anthropic、Codex は OpenAI、Gemini は Google、OpenCode はその権利者に帰属します。各社の名称やロゴは接続先の識別に使っています。Ferv は独立したアプリで、各社の公式製品ではありません。このライセンスは、第三者の名称やロゴの使用権を付与しません。
+Claude は Anthropic、Codex は OpenAI、Gemini は Google、OpenCode はその権利者に帰属します。Claude Code の接続先を示す線画は Ferv 独自のデザインです。各社の名称やロゴは接続先の識別に使っています。Ferv は独立したアプリで、各社の公式製品ではありません。このライセンスは、第三者の名称やロゴの使用権を付与しません。
 
 ## 保証について
 
