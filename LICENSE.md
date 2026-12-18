@@ -5,6 +5,7 @@ Copyright © 2026 Cookie. All rights reserved.
 ## してよいこと
 
 - Ferv を無料でダウンロードして、個人や仕事で使うこと
+- [公式のダウンロードページ](https://github.com/kukkiiKUNN/Ferv/releases/latest) のリンクを友人や同僚に共有すること
 
 ## してはいけないこと
 
@@ -19,6 +20,10 @@ Copyright © 2026 Cookie. All rights reserved.
 ## 適用範囲
 
 この条件は Ferv 独自の部分に適用されます。第三者のソフトウェアにはそれぞれのライセンスが適用されます。詳細はアプリに同梱された THIRD_PARTY_NOTICES.txt をご覧ください。適用法により制限できない権利には影響しません。
+
+## サービス名とロゴ
+
+Claude は Anthropic、Codex は OpenAI、Gemini は Google、OpenCode はその権利者に帰属します。各社の名称やロゴは接続先の識別に使っています。Ferv は独立したアプリで、各社の公式製品ではありません。このライセンスは、第三者の名称やロゴの使用権を付与しません。
 
 ## 保証について
 
